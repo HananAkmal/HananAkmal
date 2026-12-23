@@ -35,11 +35,9 @@ quest  : building apps people can actually use
 <img src="https://github-readme-stats.vercel.app/api?username=HananAkmal&show_icons=true&bg_color=0b1220&title_color=ffa657&text_color=e6edf3&icon_color=58a6ff&border_color=1f6feb" height="170" alt="GitHub stats" />
 <img src="https://streak-stats.demolab.com?user=HananAkmal&background=0B1220&border=1F6FEB&ring=FFA657&fire=FFA657&currStreakLabel=58A6FF&sideLabels=58A6FF&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=8B949E" height="170" alt="Contribution streak" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=HananAkmal&bg_color=0b1220&color=58a6ff&line=ffa657&point=79c0ff&area=true&area_color=1f6feb&hide_border=true" width="100%" alt="Contribution activity graph" />
-
 ## > TROPHIES
 
-<img src="https://github-trophies.vercel.app/?username=HananAkmal&theme=algolia&no-frame=false&margin-w=8&title=Commits,Repositories,Experience" alt="GitHub trophies" />
+<img src="https://github-trophies.vercel.app/?username=HananAkmal&theme=algolia&no-frame=false&margin-w=8&column=2&title=Commits,Repositories,Experience" alt="GitHub trophies" />
 
 `GAME SAVED. Thanks for visiting!`
 
