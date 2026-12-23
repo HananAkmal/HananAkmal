@@ -8,7 +8,7 @@
 
 ## > PLAYER CARD
 
-```yaml
+```text
 player : Hanan Akmal
 class  : Web & Mobile Developer
 skills : [PHP, Flutter, Dart]
